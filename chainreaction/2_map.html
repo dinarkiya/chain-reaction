@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>chain/reaction</title>
+    <meta charset="UTF-8" />
+
+    <!-- Windows XP Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css" />
+
+    <!-- Windows 98 Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css@0.2.3/dist/98.css" />
+  
+
+    <style>
+      @keyframes sonachib-float {
+        0%, 100% { translate: 0 0; }
+        50% { translate: 0 -10px; }
+      }
+
+      .sonachib-float {
+        animation: sonachib-float 4s ease-in-out infinite;
+      }
+
+      .contact-folder {
+        transition: translate 0.2s ease;
+      }
+
+      .contact-folder:hover {
+        translate: 0 -8px;
+      }
+    </style>
+  
+  </head>
+
+
+
+
+
+
+
+  <body style="position: relative; overflow: hidden;">
+    <video autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: 0; pointer-events: none;">
+      <source src="Timeline 1(1).mp4" type="video/mp4" />
+    </video>
+
+    <div id="map.doc" class="window" style="position: relative; z-index: 1; margin: 32px; width: 700px; height: 100px; transform: translate(545px, 40px) scale(0.95); font-family: 'Monocode', monospace; font-weight: 600;">
+         
+        <a><img class= contact-folder src="asset/globe.png" alt="globe" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(-60px, -10px) scale(0.7);">
+      </a>
+              <a href="3_sectionA.html"><img class="contact-folder" src="asset/letterA.png" alt="letterA" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(-680px, 230px) scale(0.5);">
+      </a>
+              <a href="3_sectionD.html"><img class="contact-folder" src="asset/letterD.png" alt="letterD" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(-180px, 400px) scale(0.5);">
+      </a>
+              <a href="3_sectionV.html"><img class="contact-folder" src="asset/letterV.png" alt="letterV" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(300px, 230px) scale(0.5);">
+      </a>
+
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          map.doc - chain/reaction.exe
+        </div>
+      </div>
+      <div class="window-body" style="font-size: 20px;">
+        <p>[CONFIDENTIAL INFORMATION] [OPEN AT YOUR OWN RISK]</p>
+      </div>
+    </div>
+
+    <a href="javascript:window.history.back();">Back <img class="contact-folder" src="asset/backbutton.png" alt="" 
+          style="position: relative; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(1340px, 525px) scale(0.2);">
+        </a>
+
+  </body>
+</html>

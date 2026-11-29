@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>chain/reaction</title>
+    <meta charset="UTF-8" />
+
+    <!-- Windows XP Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css" />
+
+    <!-- Windows 98 Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css@0.2.3/dist/98.css" />
+    <style>
+      @keyframes sonachib-float {
+        0%, 100% { translate: 0 0; }
+        50% { translate: 0 -10px; }
+      }
+
+      .sonachib-float {
+        animation: sonachib-float 4s ease-in-out infinite;
+      }
+
+      .contact-folder {
+        transition: translate 0.2s ease;
+      }
+
+      .contact-folder:hover {
+        translate: 0 -8px;
+      }
+    </style>
+  </head>
+
+
+
+
+
+
+
+  <body style="position: relative; overflow: hidden;">
+    <video autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: 0; pointer-events: none;">
+      <source src="Timeline 1(1).mp4" type="video/mp4" />
+    </video>
+
+    <div id="log-01" class="window" style="position: relative; z-index: 1; margin: 32px; width: 800px; height: 800px; transform: translate(900px, 100px) scale(0.95); font-family: 'Monocode', monospace; font-weight: 600;">
+
+        <a><img class="sonachib-float" src="asset/guys.png" alt="guys" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(-60px, -425px) scale(0.3);">
+      </a>
+
+        <a><img class="sonachib-float" src="asset/sonachib.png" alt="sonachib" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(-1070px, -180px) scale(1);">
+      </a>
+
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          projects.rar - chain/reaction.exe
+        </div>
+
+
+      </div>
+      <div class="window-body" style="font-size: 40px;">
+        <p>you've found my projects sections! in here, you can find projects that ive did ranging from when i was in
+            vocational high school, and up until my uni projects too! although, the vocational high school one is really
+            only just the portofolio reel i did [i worked so hard on it]... click on the icons to see my stuff!! :D
+        </p>
+      </div>
+    </div>
+
+
+        <div id="personal-projects" class="window" style="position: relative; z-index: 1; margin: 32px; width: 400px; height: 250px; transform: translate(480px, -800px) scale(0.95); font-family: 'Monocode', monospace; font-weight: 600;">
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          personal_projects.exe
+        </div>
+      </div>
+      <div class="window-body" style="font-size: 40px;">
+        <a href="3_personalproject.html">
+          <img class="contact-folder" src="asset/personalprojectslogo.png" alt="chainreactionlogofinal" 
+            style="position: absolute; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(-715px, -355px) scale(0.22); user-select: none; -webkit-user-drag: none;">
+        </a>
+      </div>
+    </div>
+
+        <div id="uni-projects" class="window" style="position: relative; z-index: 1; margin: 32px; width: 400px; height: 300px; transform: translate(280px, -800px) scale(1); font-family: 'Monocode', monospace; font-weight: 600;">
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          uni_projects.exe
+        </div>
+      </div>
+      <div class="window-body" style="font-size: 40px;">
+        <a href="3_uniproject.html">
+          <img class="contact-folder" src="asset/uniprojectslogo.png" alt="uniprojectslogo" 
+            style="position: absolute; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(-735px, -320px) scale(0.25); user-select: none; -webkit-user-drag: none;">
+        </a>
+      </div>
+    </div>
+
+        <div id="animationreels" class="window" style="position: relative; z-index: 1; margin: 32px; width: 500px; height: 200px; transform: translate(350px, -800px) scale(1); font-family: 'Monocode', monospace; font-weight: 600;">
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          animation_reels.exe
+        </div>
+      </div>
+      <div class="window-body" style="font-size: 40px;">
+        <a href="3_animationreels.html">
+          <img class="contact-folder" src="asset/animationreellogo.png" alt="chainreactionlogofinal" 
+            style="position: absolute; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(-790px, -290px) scale(0.20); user-select: none; -webkit-user-drag: none;">
+        </a>
+      </div>
+    </div>
+
+
+    <a href="javascript:window.history.back();">Back <img class="contact-folder" src="asset/backbutton.png" alt="" 
+          style="position: fixed; right: 16px; bottom: 16px; z-index: 1; width: auto; height: auto; transform: translate(110px, 60px) scale(0.2);">
+        </a>
+
+    
+  </body>
+</html>

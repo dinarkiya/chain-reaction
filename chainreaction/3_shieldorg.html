@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>chain/reaction</title>
+    <meta charset="UTF-8" />
+
+    <!-- Windows XP Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css" />
+
+    <!-- Windows 98 Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css@0.2.3/dist/98.css" />
+  
+    <style>
+      @keyframes sonachib-float {
+        0%, 100% { translate: 0 0; }
+        50% { translate: 0 -10px; }
+      }
+
+      .sonachib-float {
+        animation: sonachib-float 4s ease-in-out infinite;
+      }
+
+      .contact-folder {
+        transition: translate 0.2s ease;
+      }
+
+      .contact-folder:hover {
+        translate: 0 -8px;
+      }
+    </style>
+  
+  </head>
+
+
+
+
+
+
+
+  <body style="position: relative; overflow: hidden;">
+    <video autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: 0; pointer-events: none;">
+      <source src="Timeline 1(1).mp4" type="video/mp4" />
+    </video>
+
+    <div id="SHIELDORG" class="window" style="position: relative; z-index: 1; margin: 32px; width: 1500px; height: 900px; transform: translate(130px, 10px) scale(0.95); font-family: 'Monocode', monospace; font-weight: 600;">
+      
+         <a><img class="sonachib-float" src="asset/guys.png" alt="guys" 
+          style="position: fixed; z-index: 0; margin: 32px; width: auto; height: auto; transform: translate(650px, -320px) scale(0.3);">
+      </a>
+
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          S.H.I.E.L.D.ORG - chain/reaction.exe
+        </div>
+      </div>
+      <div class="window-body" style="font-size: 40px;">
+        <p>----------------------------------------------------</p>
+        <p style="font-size: 30px; max-width: 800px;">
+            an organization based on the D zone, compiled of many citizens of #####. S.H.I.E.L.D org focuses on the peace and safety of the people. 
+            while it might not be the main forces tasked to enforce the rules, this organization works more like a personal bodyguard and social workers.
+            
+        </p>
+
+        <a>
+          <img src="asset/shieldorg.png" alt="shieldorg" 
+          style="position: relative; z-index: 1; margin: 32px; width: 200px; height: 200px; transform: translate(1000px, -220px) scale(2);">
+        </a>
+                <p style="font-size: 25px; position: relative; margin: 0; width: 600px; box-sizing: border-box; overflow-wrap: anywhere; transform: translate(870px, -150px);"
+                >the S.H.I.E.L.D works under the ruler of D zone, and its main attribute is the leaf crown on their heads. under most circumstances, 
+                they use the shield as a tool in their disposal. every chain tied to the shield carry a heavy burden to the user, 
+                as a mean of restraint. can be broken for a surge of power.
+            </p>
+
+        <a href="4_lay.html">
+          <img class="contact-folder" src="asset/layportrait.png" alt="lay" 
+          style="position: fixed; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(-80px, -620px) scale(0.6);">
+        </a>
+
+        <a href="4_rone.html">
+          <img class="contact-folder" src="asset/roneportrait.png" alt="rone" 
+          style="position: fixed; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(180px, -620px) scale(0.6);">
+        </a>
+
+        <a href="4_lim.html">
+          <img class="contact-folder" src="asset/limportrait.png" alt="limportrait" 
+          style="position: fixed; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(440px, -620px) scale(0.6);">
+        </a>
+
+        <a href="javascript:window.history.back();" aria-label="Back"><img class="contact-folder" src="asset/backbutton.png" alt="Back" 
+          style="position: fixed; z-index: 2; display: inline-block; margin: 0; width: 80px; height: auto; left: 1510px; top: 830px;">
+        </a>
+
+  </body>
+</html>

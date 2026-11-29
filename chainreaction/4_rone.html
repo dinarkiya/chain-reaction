@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>chain/reaction</title>
+    <meta charset="UTF-8" />
+
+    <!-- Windows XP Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css" />
+
+    <!-- Windows 98 Theme (include only one theme at a time) -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css@0.2.3/dist/98.css" />
+  
+    <style>
+      @keyframes sonachib-float {
+        0%, 100% { translate: 0 0; }
+        50% { translate: 0 -10px; }
+      }
+
+      .sonachib-float {
+        animation: sonachib-float 4s ease-in-out infinite;
+      }
+
+      .contact-folder {
+        transition: translate 0.2s ease;
+      }
+
+      .contact-folder:hover {
+        translate: 0 -8px;
+      }
+    </style>
+  
+  </head>
+
+
+
+
+
+
+
+  <body style="position: relative; overflow: hidden;">
+    <video autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: 0; pointer-events: none;">
+      <source src="Timeline 1(1).mp4" type="video/mp4" />
+    </video>
+
+    <div id="SHIELDORG" class="window" style="position: relative; z-index: 1; margin: 32px; width: 800px; height: 900px; transform: translate(130px, 10px) scale(0.95); font-family: 'Monocode', monospace; font-weight: 600;">
+      
+
+      <div class="title-bar">
+        <div class="title-bar-text" style="font-size: 18px;">
+          S.H.I.E.L.D.ORG - RONE - chain/reaction.exe
+        </div>
+      </div>
+      <div class="window-body" style="font-size: 40px;">
+        <p>-----------------------------</p>
+        <p style="font-size: 30px; max-width: 800px;">
+            manager of the 1st district, rone. he is very rough on the edges and very loud, in a friendly manner. 
+            despite his personality, hes very dependable, even if his methods are....unique. very fond of lim, and has great respect for lay.
+        </p>
+
+        <style>
+          .image-link img {
+            position: fixed;
+            z-index: 1;
+            margin: 32px;
+            width: auto;
+            height: auto;
+            transform: translate(400px, -860px) scale(0.6);
+          }
+
+          .image-link .image-default {
+            animation: image-float 4s ease-in-out infinite;
+          }
+
+          .image-link .image-hover {
+            opacity: 0;
+          }
+
+          .image-link:hover .image-default {
+            opacity: 0;
+            animation: image-jump 650ms ease-in-out;
+          }
+
+          .image-link:hover .image-hover {
+            opacity: 1;
+            animation: image-jump 650ms ease-in-out;
+          }
+
+          @keyframes image-float {
+            0%, 100% { transform: translate(400px, -860px) scale(0.6); }
+            50% { transform: translate(400px, -872px) scale(0.6); }
+          }
+
+          @keyframes image-jump {
+            0% { transform: translate(400px, -860px) scale(0.6); }
+            35% { transform: translate(400px, -902px) scale(0.6); }
+            65% { transform: translate(400px, -856px) scale(0.6); }
+            100% { transform: translate(400px, -860px) scale(0.6); }
+          }
+        </style>
+        <a class="image-link">
+          <img class="image-default" src="asset/rone.png" alt="lynn" />
+          <img class="image-hover" src="asset/rone2.png" alt="lynn" />
+        </a>
+
+        <a>
+          <img src="asset/laypfp.png" alt="laypfp" 
+          style="position: fixed; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(-170px, -170px) scale(0.4);">
+        </a>
+
+        <a>
+          <img src="asset/limpfp.png" alt="limpfp" 
+          style="position: fixed; z-index: 1; margin: 32px; width: auto; height: auto; transform: translate(-170px, 50px) scale(0.4);">
+        </a>
+
+        <p style="font-size: 25px; max-width: 500px; transform: translate(230px, 100px);"
+        >"loud...so loud... but his company is nice."
+        </p>
+
+        <p style="font-size: 25px; max-width: 500px; transform: translate(230px, 190px);"
+        >"aha...ha...hes really quite the guy isnt he? i wish i had his energy, super welcoming one. i appreciate it."
+        </p>
+
+        <a href="javascript:window.history.back();" aria-label="Back"><img class="contact-folder" src="asset/backbutton.png" alt="Back" 
+          style="position: fixed; z-index: 2; display: inline-block; margin: 0; width: 80px; height: auto; left: 810px; top: 830px;">
+        </a>
+
+  </body>
+</html>
